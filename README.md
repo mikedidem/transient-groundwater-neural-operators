@@ -4,7 +4,7 @@ Research software for **Neural-Operator Surrogates for Transient Groundwater Sys
 Insights into Model Performance Trade-offs**, by Michael Edidem, Ruopu Li,
 and Pouria Kharazi, accepted in *Advances in Water Resources*.
 
-[Download the data, results, and trained models on Figshare](https://doi.org/10.6084/m9.figshare.34845990)
+[Download the data, results, and trained models on Figshare](https://doi.org/10.6084/m9.figshare.35367898)
 
 The study uses 1,200 MODFLOW-2005 simulations of a heterogeneous unconfined
 aquifer to evaluate how temporal conditioning and conservation training affect
@@ -20,7 +20,7 @@ hydraulic-head accuracy, local and domain water balance, and stream–aquifer ex
 | Download the archived code snapshot | `04_reproduction_code.zip` |
 
 The archives, data dictionary, and file checksums are available in the
-[Figshare deposit](https://doi.org/10.6084/m9.figshare.34845990).
+[Figshare deposit](https://doi.org/10.6084/m9.figshare.35367898).
 
 ## Reproduce tables from saved metrics
 
@@ -61,7 +61,7 @@ Release verification covered saved-metric replay and checkpoint loading.
 
 ## Citation and license
 
-Cite the accompanying article and the [Figshare record](https://doi.org/10.6084/m9.figshare.34845990)
+Cite the accompanying article and the [Figshare record](https://doi.org/10.6084/m9.figshare.35367898)
 when reusing data, results, or checkpoints. For a code citation, use
 [`CITATION.cff`](CITATION.cff).
 
