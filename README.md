@@ -2,7 +2,9 @@
 
 Research software for **Neural-Operator Surrogates for Transient Groundwater Systems:
 Insights into Model Performance Trade-offs**, by Michael Edidem, Ruopu Li,
-and Pouria Kharazi, accepted in *Advances in Water Resources*.
+and Pouria Kharazi, published in *Advances in Water Resources*.
+
+If you use this code in your research, please cite the accompanying article. [Journal article](https://doi.org/10.1016/j.advwatres.2026.105621)
 
 [Download the data, results, and trained models on Figshare](https://doi.org/10.6084/m9.figshare.35367898)
 
@@ -61,7 +63,7 @@ Release verification covered saved-metric replay and checkpoint loading.
 
 ## Citation and license
 
-Cite the accompanying article and the [Figshare record](https://doi.org/10.6084/m9.figshare.35367898)
+Cite the [journal article](https://doi.org/10.1016/j.advwatres.2026.105621) and the [Figshare record](https://doi.org/10.6084/m9.figshare.35367898)
 when reusing data, results, or checkpoints. For a code citation, use
 [`CITATION.cff`](CITATION.cff).
 

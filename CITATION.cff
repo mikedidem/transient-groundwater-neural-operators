@@ -11,6 +11,20 @@ authors:
     family-names: Kharazi
 repository-code: "https://github.com/mikedidem/transient-groundwater-neural-operators"
 license: MIT
+preferred-citation:
+  type: article
+  title: "Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs"
+  journal: "Advances in Water Resources"
+  year: 2026
+  start: 105621
+  doi: "10.1016/j.advwatres.2026.105621"
+  authors:
+    - given-names: Michael
+      family-names: Edidem
+    - given-names: Ruopu
+      family-names: Li
+    - given-names: Pouria
+      family-names: Kharazi
 references:
   - type: data
     title: "Data and results for Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs"
