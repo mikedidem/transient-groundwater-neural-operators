@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite it and the associated article. If you use the data or results, also cite the Figshare deposit."
+title: "Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs"
+type: software
+authors:
+  - given-names: Michael
+    family-names: Edidem
+  - given-names: Ruopu
+    family-names: Li
+  - given-names: Pouria
+    family-names: Kharazi
+repository-code: "https://github.com/mikedidem/transient-groundwater-neural-operators"
+license: MIT
+references:
+  - type: data
+    title: "Data and results for Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs"
+    authors:
+      - given-names: Michael
+        family-names: Edidem
+      - given-names: Ruopu
+        family-names: Li
+      - given-names: Pouria
+        family-names: Kharazi
+    doi: "10.6084/m9.figshare.34845990"
