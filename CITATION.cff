@@ -13,7 +13,7 @@ repository-code: "https://github.com/mikedidem/transient-groundwater-neural-oper
 license: MIT
 references:
   - type: data
-    title: "<b>Data and results for Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs</b>"
+    title: "Data and results for Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs"
     authors:
       - given-names: Michael
         family-names: Edidem
