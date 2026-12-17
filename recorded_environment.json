@@ -1,0 +1,11 @@
+{
+  "python": "3.9.12",
+  "numpy": "1.26.1",
+  "torch": "2.5.1+cu121",
+  "scipy": "1.11.3",
+  "matplotlib": "3.9.4",
+  "flopy": "3.9.2",
+  "pandas": "2.1.1",
+  "gpu": "NVIDIA GeForce RTX 2060 SUPER",
+  "scope": "Recorded revised main training environment. Supporting component runs retain their own training summaries."
+}

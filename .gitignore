@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/data/
+/results/
+/analysis/
+/figures/
+/reproduced_tables/
+*.pt
+*.npz
+*.zip
